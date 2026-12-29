@@ -1,6 +1,6 @@
 # 📡 Pipeline Pulse
 
-> A production-grade AWS data pipeline monitoring dashboard — built as a single-file web app.
+> A simulated AWS data pipeline monitoring dashboard — built as a single-file web app.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue?style=for-the-badge&logo=github)](https://saikiranakuthota.github.io/pipeline-pulse)
 [![HTML](https://img.shields.io/badge/Built%20With-HTML%2FJS-orange?style=for-the-badge&logo=html5)]()
@@ -10,7 +10,7 @@
 
 ## 🚀 Overview
 
-**Pipeline Pulse** is an interactive AWS Data Engineering operations dashboard that simulates real-time monitoring of a production data platform. It mirrors the exact infrastructure I designed and managed professionally — from S3 ingestion through Glue ETL, Delta Lake, Redshift, and Power BI delivery.
+**Pipeline Pulse** is an interactive AWS Data Engineering operations dashboard that simulates real-time monitoring of a data platform, from S3 ingestion through Glue ETL, Delta Lake, Redshift, and Power BI delivery.
 
 Fully self-contained. No backend. No build tools. Open `index.html` and it runs.
 
@@ -66,7 +66,8 @@ Monitoring layer: **Amazon CloudWatch** + **AWS Lambda** alerting + **Terraform*
 
 ```bash
 git clone https://github.com/saikiranakuthota/pipeline-pulse.git
-open pipeline-pulse.html
+cd pipeline-pulse
+open index.html
 ```
 
 Or deploy to GitHub Pages for a live URL in 60 seconds:
