@@ -6,6 +6,11 @@
 [![HTML](https://img.shields.io/badge/Built%20With-HTML%2FJS-orange?style=for-the-badge&logo=html5)]()
 [![AWS](https://img.shields.io/badge/Simulates-AWS%20Stack-yellow?style=for-the-badge&logo=amazonaws)]()
 
+![Pipeline Pulse dashboard with simulated data](screenshot.png)
+
+*All figures in the dashboard are simulated.*
+
+
 ---
 
 ## 🚀 Overview
